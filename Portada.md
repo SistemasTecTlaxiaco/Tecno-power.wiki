@@ -1,1 +1,1 @@
-![ilustracion1:Portada](https://github.com/SistemasTecTlaxiaco/Tecno-power/blob/main/Portada.jpg)
+![ilustracion1:Portada_1](https://github.com/SistemasTecTlaxiaco/Tecno-power/blob/main/Portada_1.jpg)
