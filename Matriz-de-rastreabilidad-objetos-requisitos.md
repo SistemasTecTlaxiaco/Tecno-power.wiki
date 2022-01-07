@@ -7,3 +7,4 @@ Con la captura de requisitos conseguimos una visión certera del Proyecto y esta
 
 Matriz de nuestro proyecto:
 
+![ilustracion5:Matriz de rastreabilidad objetos requisitos](https://github.com/SistemasTecTlaxiaco/Tecno-power/blob/main/Matriz.jpeg)
