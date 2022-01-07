@@ -1,1 +1,1 @@
-s
+![ilustracion3:Diagrama de caso de usos](https://github.com/SistemasTecTlaxiaco/Tecno-power/blob/main/CASOS%20DE%20USO%20DEL%20SISTEMA.jpg)
