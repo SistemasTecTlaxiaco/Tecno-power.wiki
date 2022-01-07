@@ -18,7 +18,7 @@
 6. [Matriz de rastreabilidad Objetivos/ Requisitos][Matriz de rastreabilidad Objetivos/ Requisitos]
 7. [Glosario][Glosario]
 
-
+[home]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki
  [Portada]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Portada
 [índice]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Indice
 [Listado de ilustraciones]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-ilustraciones
