@@ -28,7 +28,8 @@
 [Descripción del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Descripcion-del-sistema
 [Objetivos del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Objetivo-del-sistem
 [Catálogos de requisitos del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Catalogos-de-requisitos-del-sistema
-[Requisitos de Almacenamiento de información]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
+[Requisitos de Almacenamiento de información]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/5.1-Requisitos-de-almacenamiento-de-informaci%C3%B3n
+[Requisitos Funcionales]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
  [Diagramas de caso de uso]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Diagrama-de-caso-de-uso
  [Definición de actores]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Definicion-de-actores
  [Casos de uso del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casos-de-uso-del-sistema
