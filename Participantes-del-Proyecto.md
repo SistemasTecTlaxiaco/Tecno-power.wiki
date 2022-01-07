@@ -1,1 +1,1 @@
-![ilustracion2:Participantes del Proyecto](https://github.com/SistemasTecTlaxiaco/Tecno-power)
+![ilustracion2:Participantes del Proyecto](https://github.com/SistemasTecTlaxiaco/Tecno-power/blob/main/Rol.jpg)
