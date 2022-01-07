@@ -1,4 +1,5 @@
 ## ÍNDICE
+## [Casa](https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casa)
 ## [Portada](https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Portada)
 ## [Listado de Ilustraciones]( https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-ilustraciones)
 ##  [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-tablas)
