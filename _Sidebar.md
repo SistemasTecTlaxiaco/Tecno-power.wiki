@@ -2,7 +2,7 @@
 * [Home][home]
 * [Portada][portada]
 * [Índice][índice]
-* [Lista de ilustraciones][lista de ilustraciones]
+* [Listado de ilustraciones][Listado de ilustraciones]
 * [Lista de tablas][Lista de tablas]
 1. [introducción][introducción]
 2. [Participantes del proyecto][Participantes del proyecto]
@@ -20,14 +20,15 @@
 
 
  [Portada]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Portada
+[índice]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Indice
 [Listado de ilustraciones]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-ilustraciones
   [Lista de Tablas]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-tablas
- [Introducción]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Introduccion
-[Participantes del Proyecto ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Participantes-del-Proyecto
-[Descripción del Proyecto]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Descripcion-del-sistema
+ [introducción]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Introduccion
+[Participantes del proyecto]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Participantes-del-Proyecto
+[Descripción del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Descripcion-del-sistema
 [Objetivo del Sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Objetivo-del-sistem
 [Catalogo de requisitos ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Catalogos-de-requisitos-del-sistema
-[ Requisitos funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
+[Requisitos funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
  [Diagramas de casos de uso ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Diagrama-de-caso-de-uso
  [Definición de actores ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Definicion-de-actores
  [Casos de uso del sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casos-de-uso-del-sistema
