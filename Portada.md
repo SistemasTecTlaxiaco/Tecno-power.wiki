@@ -1,1 +1,1 @@
-Tecnologico de tlaxiaco
+![ilustracion1:Portada](https://github.com/SistemasTecTlaxiaco/Tecno-power/blob/main/Portada.jpg)
