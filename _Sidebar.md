@@ -26,12 +26,12 @@
  [introducción]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Introduccion
 [Participantes del proyecto]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Participantes-del-Proyecto
 [Descripción del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Descripcion-del-sistema
-[Objetivo del Sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Objetivo-del-sistem
-[Catalogo de requisitos ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Catalogos-de-requisitos-del-sistema
-[Requisitos funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
- [Diagramas de casos de uso ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Diagrama-de-caso-de-uso
- [Definición de actores ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Definicion-de-actores
- [Casos de uso del sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casos-de-uso-del-sistema
- [Requisitos no funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-no-funcionales
- [Matriz de rastreabilidad objetivos/requisitos]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Matriz-de-rastreabilidad-objetos-requisitos
+[Objetivos del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Objetivo-del-sistem
+[Catálogos de requisitos del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Catalogos-de-requisitos-del-sistema
+[Requisitos de Almacenamiento de información]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
+ [Diagramas de caso de uso]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Diagrama-de-caso-de-uso
+ [Definición de actores]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Definicion-de-actores
+ [Casos de uso del sistema]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casos-de-uso-del-sistema
+ [Requisitos no funcionales]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-no-funcionales
+ [Matriz de rastreabilidad Objetivos/ Requisitos]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Matriz-de-rastreabilidad-objetos-requisitos
  [Glosario]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Glosario
