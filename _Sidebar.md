@@ -20,17 +20,17 @@
 
 
  [Portada]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Portada
-[Listado de Ilustraciones]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-ilustraciones
+[Listado de ilustraciones]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-ilustraciones
   [Lista de Tablas]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Lista-de-tablas
- [1. Introducción]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Introduccion
-[2. Participantes del Proyecto ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Participantes-del-Proyecto
-[3. Descripción del Proyecto]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Descripcion-del-sistema
-[4. Objetivo del Sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Objetivo-del-sistem
-[5.1 Catalogo de requisitos ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Catalogos-de-requisitos-del-sistema
-[5.2 Requisitos funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
- [5.2.1 Diagramas de casos de uso ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Diagrama-de-caso-de-uso
- [5.2.2 Definición de actores ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Definicion-de-actores
- [5.2.3 Casos de uso del sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casos-de-uso-del-sistema
- [5.3 Requisitos no funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-no-funcionales
- [6. Matriz de rastreabilidad objetivos/requisitos]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Matriz-de-rastreabilidad-objetos-requisitos
- [7.Glosario]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Glosario
+ [Introducción]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Introduccion
+[Participantes del Proyecto ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Participantes-del-Proyecto
+[Descripción del Proyecto]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Descripcion-del-sistema
+[Objetivo del Sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Objetivo-del-sistem
+[Catalogo de requisitos ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Catalogos-de-requisitos-del-sistema
+[ Requisitos funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-Funcionales
+ [Diagramas de casos de uso ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Diagrama-de-caso-de-uso
+ [Definición de actores ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Definicion-de-actores
+ [Casos de uso del sistema ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Casos-de-uso-del-sistema
+ [Requisitos no funcionales ]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Requisitos-no-funcionales
+ [Matriz de rastreabilidad objetivos/requisitos]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Matriz-de-rastreabilidad-objetos-requisitos
+ [Glosario]:https://github.com/SistemasTecTlaxiaco/Tecno-power/wiki/Glosario
