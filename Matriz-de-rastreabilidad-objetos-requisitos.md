@@ -1,5 +1,7 @@
 Definicion:
 
+La implementación de una matriz de rastreabilidad de requisitos ayuda a asegurar que cada requisito agrega valor a la empresa, vinculándolo con los objetivos de la empresa y del proyecto.
+
 La matriz de trazabilidad nos ayuda gestionar el alcance del proyecto y tiene como propósito mantener al día el estado de los requisitos validados del proyecto y asegurar su cumplimiento. 
 Previo a confeccionar la matriz, debemos recopilar los requisitos. Este proceso busca determinar, documentar y gestionar las necesidades de las y los interesados.
 En ocasiones, el/la cliente/a del proyecto quiere unas cosas, pero técnicamente necesita otras. Las dinámicas de levantamiento de información de requerimientos afinan lo que él o ella espera realmente del proyecto.
